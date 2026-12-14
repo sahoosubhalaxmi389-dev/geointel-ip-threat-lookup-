@@ -1,0 +1,62 @@
+{
+  "1.0.0.1": {
+    "ip": "1.0.0.1",
+    "country": "Australia",
+    "city": "Brisbane",
+    "network": "Apnic Research And Development",
+    "latitude": -27.4679371,
+    "longitude": 153.0280882,
+    "status": "Success",
+    "lookup_time": "2026-12-14T14:44:05.476783+00:00"
+  },
+  "1.1.1.1": {
+    "ip": "1.1.1.1",
+    "country": "Australia",
+    "city": "Brisbane",
+    "network": "Apnic Research And Development",
+    "latitude": -27.4679371,
+    "longitude": 153.0280882,
+    "status": "Success",
+    "lookup_time": "2026-12-14T14:44:07.030112+00:00"
+  },
+  "208.67.222.222": {
+    "ip": "208.67.222.222",
+    "country": "United States",
+    "city": "San Jose",
+    "network": "Cisco OpenDNS, LLC",
+    "latitude": 37.3393854,
+    "longitude": -121.894959,
+    "status": "Success",
+    "lookup_time": "2026-12-14T14:44:08.005980+00:00"
+  },
+  "8.8.4.4": {
+    "ip": "8.8.4.4",
+    "country": "United States",
+    "city": "San Jose",
+    "network": "Google LLC",
+    "latitude": 37.3393939,
+    "longitude": -121.8949553,
+    "status": "Success",
+    "lookup_time": "2026-12-14T14:44:08.493172+00:00"
+  },
+  "8.8.8.8": {
+    "ip": "8.8.8.8",
+    "country": "United States",
+    "city": "San Jose",
+    "network": "Google LLC",
+    "latitude": 37.3393939,
+    "longitude": -121.8949553,
+    "status": "Success",
+    "lookup_time": "2026-12-14T14:44:09.310182+00:00"
+  },
+  "9.9.9.9": {
+    "ip": "9.9.9.9",
+    "country": "United States",
+    "city": "San Francisco",
+    "network": "Quad9",
+    "latitude": 37.7749262,
+    "longitude": -122.419422,
+    "status": "Success",
+    "lookup_time": "2026-12-14T14:44:10.681169+00:00"
+  }
+}
